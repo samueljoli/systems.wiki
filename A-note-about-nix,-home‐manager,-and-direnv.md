@@ -200,3 +200,6 @@ nix-store --gc --print-roots | wc -l >> ~/nix-gc-roots.log
 ```
 
 Goal: Keep store under 50GB, GC roots under 200.
+
+## Reference:
+- https://nixos.wiki/wiki/Cleaning_the_nix_store
